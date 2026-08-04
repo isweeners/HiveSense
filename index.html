@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HiveSense</title>
+  <meta name="description" content="Open-source ESPHome and Home Assistant hive monitoring platform.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Open-source beehive telemetry</p>
+      <h1>HiveSense</h1>
+      <p class="lede">A modular ESP32, ESPHome, and Home Assistant platform for hive weight, internal temperature, ambient conditions, and future colony-health analytics.</p>
+      <div class="actions">
+        <a class="button primary" href="docs/bom.html">View the BOM</a>
+        <a class="button" href="docs/architecture.html">System architecture</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Project goals</h2>
+      <div class="cards">
+        <article class="card"><h3>Measure</h3><p>Track hive weight, internal temperature, ambient temperature, humidity, and barometric pressure.</p></article>
+        <article class="card"><h3>Integrate</h3><p>Publish directly through ESPHome into Home Assistant with OTA updates and one-minute history.</p></article>
+        <article class="card"><h3>Detect</h3><p>Build toward swarm, feed-consumption, nectar-flow, and possible queen-loss alerts using multiple signals.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Per-hive hardware</h2>
+      <ul class="checklist">
+        <li>ESP-WROOM-32, 30-pin development board</li>
+        <li>Four 50 kg half-bridge load cells and one HX711</li>
+        <li>One internal DS18B20 temperature probe</li>
+        <li>One BME280 ambient temperature, humidity, and pressure module</li>
+        <li>One 0.96-inch 128×64 SSD1306 I²C OLED</li>
+        <li>30-pin screw-terminal adapter</li>
+        <li>Custom PETG enclosure with removable electronics tray</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Development roadmap</h2>
+      <ol class="timeline">
+        <li><strong>V0.1 — Bench prototype:</strong> verify sensors, filtering, calibration, and Home Assistant discovery.</li>
+        <li><strong>V0.2 — One-hive pilot:</strong> validate mechanics, drift, weather sealing, and data quality.</li>
+        <li><strong>V1.0 — Four-hive deployment:</strong> standardized enclosures, wiring, firmware, and dashboard.</li>
+        <li><strong>Future:</strong> battery/solar telemetry, acoustics, swarm alerts, and queen-loss confidence scoring.</li>
+      </ol>
+    </section>
+
+    <section class="note">
+      <h2>Important limitation</h2>
+      <p>HiveSense should report anomalies and confidence, not claim definitive biological diagnoses. Queen status must still be confirmed by inspection.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">HiveSense — built for practical, maintainable hive monitoring.</div>
+  </footer>
+</body>
+</html>
