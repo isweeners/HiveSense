@@ -1,0 +1,12 @@
+{
+  "name": "hivesense-print-package",
+  "version": "0.2.1",
+  "private": true,
+  "scripts": {
+    "generate": "node src/generate.mjs",
+    "validate": "node src/validate.js"
+  },
+  "dependencies": {
+    "manifold-3d": "^3.3.2"
+  }
+}

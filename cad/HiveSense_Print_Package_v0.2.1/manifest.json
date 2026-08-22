@@ -1,0 +1,201 @@
+{
+  "revision": "0.2.1",
+  "generated_at": "2026-08-09T21:50:45.373Z",
+  "parts": [
+    {
+      "name": "00_fit_check_coupon",
+      "file": "STL/00_fit_check_coupon.stl",
+      "size_mm": [
+        190,
+        100,
+        9.65
+      ],
+      "volume_cm3": 56.45,
+      "facets": 6616,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "01_enclosure_base",
+      "file": "STL/01_enclosure_base.stl",
+      "size_mm": [
+        154,
+        121,
+        48
+      ],
+      "volume_cm3": 126.06,
+      "facets": 5378,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "02_enclosure_lid",
+      "file": "STL/02_enclosure_lid.stl",
+      "size_mm": [
+        158,
+        118,
+        8
+      ],
+      "volume_cm3": 95.97,
+      "facets": 2192,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "03_universal_electronics_tray",
+      "file": "STL/03_universal_electronics_tray.stl",
+      "size_mm": [
+        132,
+        82,
+        5.8
+      ],
+      "volume_cm3": 29.03,
+      "facets": 1912,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "04_oled_bezel",
+      "file": "STL/04_oled_bezel.stl",
+      "size_mm": [
+        35.5,
+        35.5,
+        2.4
+      ],
+      "volume_cm3": 2.31,
+      "facets": 1010,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "05_side_mount_spacer",
+      "file": "STL/05_side_mount_spacer.stl",
+      "size_mm": [
+        118,
+        42,
+        12
+      ],
+      "volume_cm3": 43.28,
+      "facets": 648,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "06_bme280_pod_body",
+      "file": "STL/06_bme280_pod_body.stl",
+      "size_mm": [
+        52,
+        44,
+        34
+      ],
+      "volume_cm3": 16.43,
+      "facets": 1782,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "07_bme280_pod_cap",
+      "file": "STL/07_bme280_pod_cap.stl",
+      "size_mm": [
+        60,
+        52,
+        10
+      ],
+      "volume_cm3": 11.02,
+      "facets": 620,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "08_ds18b20_probe_clip",
+      "file": "STL/08_ds18b20_probe_clip.stl",
+      "size_mm": [
+        34,
+        18,
+        18
+      ],
+      "volume_cm3": 2.19,
+      "facets": 1060,
+      "manifold_source": true,
+      "copies_per_node": 4
+    },
+    {
+      "name": "09_cable_comb",
+      "file": "STL/09_cable_comb.stl",
+      "size_mm": [
+        92,
+        18,
+        5
+      ],
+      "volume_cm3": 7.66,
+      "facets": 1340,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "10_overload_stop",
+      "file": "STL/10_overload_stop.stl",
+      "size_mm": [
+        32,
+        24,
+        13
+      ],
+      "volume_cm3": 4.29,
+      "facets": 648,
+      "manifold_source": true,
+      "copies_per_node": 4
+    },
+    {
+      "name": "11_load_cell_cable_guard",
+      "file": "STL/11_load_cell_cable_guard.stl",
+      "size_mm": [
+        86,
+        26,
+        12
+      ],
+      "volume_cm3": 7.82,
+      "facets": 572,
+      "manifold_source": true,
+      "copies_per_node": 4
+    },
+    {
+      "name": "12_aluminum_plate_alignment_template",
+      "file": "STL/12_aluminum_plate_alignment_template.stl",
+      "size_mm": [
+        101.6,
+        76.2,
+        2
+      ],
+      "volume_cm3": 3.09,
+      "facets": 592,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "13_rj45_connector_plate_rectangular",
+      "file": "STL/13_rj45_connector_plate_rectangular.stl",
+      "size_mm": [
+        148,
+        48,
+        3.2
+      ],
+      "volume_cm3": 13.71,
+      "facets": 1836,
+      "manifold_source": true,
+      "copies_per_node": 1
+    },
+    {
+      "name": "14_rj45_connector_plate_round",
+      "file": "STL/14_rj45_connector_plate_round.stl",
+      "size_mm": [
+        148,
+        48,
+        3.2
+      ],
+      "volume_cm3": 14.48,
+      "facets": 1772,
+      "manifold_source": true,
+      "copies_per_node": 1
+    }
+  ]
+}

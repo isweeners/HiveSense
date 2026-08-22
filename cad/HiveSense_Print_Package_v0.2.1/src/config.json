@@ -1,0 +1,54 @@
+{
+  "revision": "0.2.1",
+  "printer": {
+    "model": "Wanhao Duplicator i3",
+    "bed_x_mm": 200,
+    "bed_y_mm": 200,
+    "nozzle_mm": 0.4
+  },
+  "enclosure": {
+    "outer_x_mm": 154,
+    "outer_y_mm": 114,
+    "height_mm": 48,
+    "wall_mm": 3,
+    "bottom_mm": 3.2,
+    "corner_radius_mm": 5,
+    "m3_clearance_mm": 3.2,
+    "lid_screw_pilot_mm": 2.8,
+    "gland_hole_mm": 12.5,
+    "connector_bay_x_mm": 136,
+    "connector_bay_y_mm": 34,
+    "connector_bay_center_y_mm": -29,
+    "connector_plate_x_mm": 148,
+    "connector_plate_y_mm": 48,
+    "connector_plate_thickness_mm": 3.2,
+    "connector_plate_hole_x_mm": 70,
+    "connector_plate_hole_y_mm": 20
+  },
+  "rj45": {
+    "count": 4,
+    "center_spacing_mm": 35,
+    "rectangular_cutout_x_mm": 24.5,
+    "rectangular_cutout_y_mm": 28.5,
+    "rectangular_corner_radius_mm": 1.5,
+    "round_cutout_diameter_mm": 28.5
+  },
+  "oled": {
+    "pcb_x_mm": 27.5,
+    "pcb_y_mm": 27.5,
+    "visible_x_mm": 22.5,
+    "visible_y_mm": 12.5
+  },
+  "bme280": {
+    "max_pcb_x_mm": 21,
+    "max_pcb_y_mm": 18
+  },
+  "platform": {
+    "hive_x_mm": 412.75,
+    "hive_y_mm": 508,
+    "aluminum_plate_x_mm": 101.6,
+    "aluminum_plate_y_mm": 76.2,
+    "aluminum_plate_thickness_mm": 3.175
+  },
+  "fit_allowance_mm": 0.35
+}
