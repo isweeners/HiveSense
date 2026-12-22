@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 · Mechanical prototype
+
+- Rounded 4.8 mm walls, external screw bosses, continuous gasket channels and gusseted tabs. Allow 16 inserts per node.
+- Deeper OLED visor with side shades, sloped weather plates and a removable sensor cradle.
+- Added OpenSCAD source, 12 STLs, mesh and alignment tests, assembly renders and revised fit coupon.
+- Firmware, pin assignments and shared weather host unchanged. Physical fit and exposure tests pending.
+
 ## 0.3.0 · Shared weather prototype
 
 - One shielded BME280 per apiary on Hive 1. Separate OLED per hive.

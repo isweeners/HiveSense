@@ -6,4 +6,4 @@ Plan eight 4 × 3 × ⅛ inch aluminum plates per scale, above and below each co
 
 Label corners from the entrance. Identify each half-bridge center tap by resistance, verify polarity and combine four cells into one full bridge per the actual cell or combiner diagram. Connect excitation to E+/E− and signal to A+/A−. Confirm loading any corner moves counts in the same direction. Leave slack across the moving gap. Attach enclosures and cable clamps only to fixed wood.
 
-[Pin map](../Pin_Assignments.md) · [Print instructions](../cad/HiveSense_Print_Package_v0.3.0/) · [Calibration](../firmware/)
+[Pin map](../Pin_Assignments.md) · [Print instructions](../cad/HiveSense_Print_Package_v0.3.1/) · [Calibration](../firmware/)
