@@ -1,3 +1,10 @@
-# Firmware
+# Commission one hive first
 
-Planned project files will be added here.
+1. Copy this directory into your ESPHome configuration folder, keeping packages/ alongside the four YAMLs. Merge the example secrets into your local secrets.yaml. Generate a different API key for each device with `openssl rand -base64 32` and use unique OTA passwords. Keep secrets private. Initial builds need network access for the Roboto font.
+2. With the [wiring](../Pin_Assignments.md) checked, run `esphome config hive-1.yaml`, then `esphome compile hive-1.yaml`. Repeat for 2–4 before deployment. These are prototype templates pending compilation and hardware testing.
+3. Connect the first ESP32 over USB and run `esphome run hive-1.yaml`. Check the log for the OLED at 0x3C and BME280 at 0x76. Edit packages/weather.yaml for 0x77 if required. Verify a single internal probe and changing raw counts. Keep I²C leads short and test at installed length.
+4. Assemble the empty scale including its top deck. Once stable, average a minute of raw counts for empty_count. Center a known weight and repeat for loaded_count. Set reference_lb to the applied pounds. Enter plain numbers inside the quotes in that hive's YAML. Rebuild and upload. A negative count slope is fine. Equal counts or zero reference leave weight unavailable. Never zero an occupied hive.
+5. Test a second mass, repeat at each corner, remove it and check return to zero. Record error and overnight drift before installing a colony. Look for binding, taut cables or uneven support before adjusting filters.
+6. Add each device through the ESPHome integration in Home Assistant. Use [this manual card](../home-assistant/apiary.yaml) once, substituting actual entity IDs and removing unbuilt hives. Disconnect Hive 1 briefly to verify other scales continue. Weather will be unavailable until the host returns.
+
+[HX711](https://esphome.io/components/sensor/hx711/) · [BME280](https://esphome.io/components/sensor/bme280/) · [Dallas](https://esphome.io/components/sensor/dallas_temp/) · [OLED](https://esphome.io/components/display/ssd1306/)

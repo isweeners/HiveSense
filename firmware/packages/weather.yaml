@@ -1,0 +1,11 @@
+# One per apiary. Keep this bus local to the host pallet.
+sensor:
+  - platform: bme280_i2c
+    address: 0x76
+    temperature:
+      name: "Apiary temperature"
+    humidity:
+      name: "Apiary humidity"
+    pressure:
+      name: "Apiary pressure"
+    update_interval: 60s

@@ -1,0 +1,101 @@
+{
+  "00_coupon": {
+    "triangles": 1466,
+    "volume_mm3": 27150,
+    "size": [
+      88,
+      37,
+      10
+    ]
+  },
+  "01_host": {
+    "triangles": 10552,
+    "volume_mm3": 275490,
+    "size": [
+      174,
+      110,
+      51
+    ]
+  },
+  "01_standard": {
+    "triangles": 10356,
+    "volume_mm3": 276714,
+    "size": [
+      174,
+      110,
+      51
+    ]
+  },
+  "02_lid": {
+    "triangles": 1364,
+    "volume_mm3": 65783,
+    "size": [
+      150,
+      110,
+      4
+    ]
+  },
+  "03_tray": {
+    "triangles": 1884,
+    "volume_mm3": 24425,
+    "size": [
+      126,
+      71,
+      3
+    ]
+  },
+  "04_display_back": {
+    "triangles": 3368,
+    "volume_mm3": 49912,
+    "size": [
+      92,
+      50,
+      24
+    ]
+  },
+  "05_display_visor": {
+    "triangles": 1204,
+    "volume_mm3": 11126,
+    "size": [
+      68,
+      50,
+      18
+    ]
+  },
+  "06_cap": {
+    "triangles": 924,
+    "volume_mm3": 9971,
+    "size": [
+      60,
+      56,
+      3
+    ]
+  },
+  "06_baffle": {
+    "triangles": 1040,
+    "volume_mm3": 6707,
+    "size": [
+      60,
+      56,
+      3
+    ]
+  },
+  "06_base": {
+    "triangles": 2920,
+    "volume_mm3": 11854,
+    "size": [
+      84,
+      56,
+      4
+    ]
+  },
+  "07_spacer": {
+    "triangles": 256,
+    "volume_mm3": 385,
+    "size": [
+      8,
+      8,
+      7
+    ]
+  }
+}

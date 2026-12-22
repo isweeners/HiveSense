@@ -1,0 +1,29 @@
+# Manual dashboard card. Substitute the actual entity IDs from your installation.
+type: vertical-stack
+cards:
+  - type: entities
+    title: Apiary weather · Hive 1
+    entities:
+      - sensor.hive_1_apiary_temperature
+      - sensor.hive_1_apiary_humidity
+      - sensor.hive_1_apiary_pressure
+  - type: entities
+    title: Hive 1
+    entities:
+      - sensor.hive_1_weight
+      - sensor.hive_1_internal_temperature
+  - type: entities
+    title: Hive 2
+    entities:
+      - sensor.hive_2_weight
+      - sensor.hive_2_internal_temperature
+  - type: entities
+    title: Hive 3
+    entities:
+      - sensor.hive_3_weight
+      - sensor.hive_3_internal_temperature
+  - type: entities
+    title: Hive 4
+    entities:
+      - sensor.hive_4_weight
+      - sensor.hive_4_internal_temperature

@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 · Shared weather prototype
+
+- One shielded BME280 per apiary on Hive 1. Separate OLED per hive.
+- Seven or eight direct cable entries replace the RJ45 panel on new builds.
+- Parametric STL generator, fit coupon, solid-deck notes, ESPHome templates and a Home Assistant card.
+- Physical fit, weather exposure and firmware validation pending.
+
+## Earlier planning
 
 ### Added
 

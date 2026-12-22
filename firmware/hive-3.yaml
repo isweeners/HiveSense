@@ -1,0 +1,12 @@
+substitutions:
+  node: hivesense-3
+  label: "Hive 3"
+  api_key: !secret hive_3_api_key
+  ota_password: !secret hive_3_ota_password
+  # Replace with averaged raw counts from this scale. Equal readings disable pounds.
+  empty_count: "0"
+  loaded_count: "0"
+  reference_lb: "0"
+
+packages:
+  common: !include packages/common.yaml

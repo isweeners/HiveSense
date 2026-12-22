@@ -1,7 +1,7 @@
 # HiveSense Hardware Pin Assignments
 
-**Version:** 0.1\
-**Status:** Draft
+**Version:** 0.3.0\
+**Status:** Prototype
 
 ## Design Goals
 
@@ -48,7 +48,7 @@ and enclosures are interchangeable.
   SSD1306 OLED   0x3C
   BME280         0x76
 
-Both devices share GPIO21 (SDA) and GPIO22 (SCL).
+Hive 1 hosts both devices on GPIO21 and GPIO22. Hives 2–4 have only the OLED on this bus. Check the scan for 0x77 on alternate BME280 modules. Never run the bus between pallets.
 
 ------------------------------------------------------------------------
 
@@ -57,7 +57,7 @@ Both devices share GPIO21 (SDA) and GPIO22 (SCL).
 -   GPIO4
 -   4.7 kΩ pull-up resistor to 3.3 V
 -   One DS18B20 initially
--   Second DS18B20 connector reserved
+-   One probe per node in v0.3.0
 
 ------------------------------------------------------------------------
 
@@ -102,7 +102,7 @@ Reserved for:
 # Design Rules
 
 1.  All logic operates at **3.3 V**.
-2.  One firmware image supports every hive.
+2.  Build the matching hive YAML for each ESP32. Only Hive 1 includes weather.
 3.  Use JST-XH connectors for internal modules (planned).
 4.  Use M3 hardware throughout.
 5.  Keep all field wiring labeled and keyed.
@@ -110,6 +110,10 @@ Reserved for:
 ------------------------------------------------------------------------
 
 # Revision History
+
+## v0.3.0
+
+Shared weather on Hive 1. Signal pins unchanged.
 
 ## v0.1
 
